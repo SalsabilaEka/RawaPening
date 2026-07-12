@@ -72,12 +72,12 @@ Data yang digunakan berasal dari citra satelit Sentinel-2 periode Desember 2024 
 
 <h3>Tampilan GEE Apps</h3>
 <ol>
-    <li>Layer Klasifikasi Tutupan Lahan</li> <img src = "Gambar/HomePage.png" width = "600">
-    <li>Layer Sebaran Eceng Gondok</li> <img src = "Gambar/Map.png" width = "600"> <img src = "Gambar/Map2.png" width = "600">
-    <li>Layer Perubahan per Zona BBWS</li> <img src = "Gambar/CreatePoint.png" width = "600">
-    <li>Layer Kepadatan Eceng Gondok</li> <img src = "Gambar/EditPoint.png" width = "600">
-    <li>Layer Kedekatan Eceng Gondok dengan KJA</li> <img src = "Gambar/DownloadData.png" width = "600">
-    <li>Layer Hasil Survei Lapangan</li> <img src = "Gambar/Table.png" width = "600">
+    <li>Layer Klasifikasi Tutupan Lahan</li> <img src = "Layer Klasifikasi Tutupan Lahan 1.png" width = "600">
+    <li>Layer Sebaran Eceng Gondok</li> <img src = "Layer Sebaran Eceng Gondok.png" width = "600">
+    <li>Layer Perubahan per Zona BBWS</li> <img src = "Layer Perubahan Luas - Zona BBWS 1.png" width = "600">
+    <li>Layer Kepadatan Eceng Gondok</li> <img src = "Layer Kepadatan Berbasis Grid.png" width = "600">
+    <li>Layer Kedekatan Eceng Gondok dengan KJA</li> <img src = "Layer Kedekatan Eceng Gondok - KJA.png" width = "600">
+    <li>Layer Hasil Survei Lapangan</li> <img src = "Layer Hasil Survei Lapangan 1.png" width = "600">
 </ol>
 
 <h3>Pengembang</h3>
